@@ -23,7 +23,12 @@
     },
     {
       "source": "/d/prime",
-      "destination": "https://github.com/FRITO-SALAMI/dashprime-downloads/releases/download/v0.1.0/DashPrime-0.1.0-Android32.apk",
+      "destination": "https://github.com/FRITO-SALAMI/dashprime-downloads/releases/download/v0.3.0/DashPrime-0.3.0-Android32-64.apk",
+      "permanent": false
+    },
+    {
+      "source": "/d/prime64",
+      "destination": "https://github.com/FRITO-SALAMI/dashprime-downloads/releases/download/v0.3.0/DashPrime-0.3.0-Android32-64.apk",
       "permanent": false
     }
   ],
@@ -34,6 +39,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/d/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
         }
       ]
     }
