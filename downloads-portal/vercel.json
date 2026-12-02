@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/d/core",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1-r18/DashCore-1.0.1-r18-32bit.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1-r19/DashCore-1.0.1-r19-32bit.apk",
       "permanent": false
     },
     {
       "source": "/d/core64",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1-r18/DashCore-1.0.1-r18-64bit.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1-r19/DashCore-1.0.1-r19-64bit.apk",
       "permanent": false
     },
     {
