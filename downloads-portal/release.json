@@ -1,0 +1,25 @@
+{
+  "version": "1.1.1",
+  "releaseTag": "v1.1.1-build112",
+  "date": "2026-12-05",
+  "downloads": [
+    {
+      "file": "DashCore-1.1.1-32bit.apk",
+      "bytes": 106973960,
+      "sha256": "27a47a7ef11ce6b9785ce365fc9a17778bf1b498870b41080b22defae6c4a7c8",
+      "versionCode": 1112
+    },
+    {
+      "file": "DashCore-1.1.1-64bit.apk",
+      "bytes": 108584199,
+      "sha256": "0201f5437bca3a07ba5c266d555f7c89169844bd1d72cd4bec7c0be842eb6a13",
+      "versionCode": 2112
+    },
+    {
+      "file": "DashCore-Link-0.2.1.apk",
+      "bytes": 1026766,
+      "sha256": "61ff1235db277dee4e27256d68d32e9a779a9bf473c20cf395c0726246d40acc",
+      "versionCode": 3
+    }
+  ]
+}
