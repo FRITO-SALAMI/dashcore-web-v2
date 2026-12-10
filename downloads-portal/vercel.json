@@ -3,17 +3,12 @@
   "redirects": [
     {
       "source": "/d/core",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.4/DashCore-1.1.4-32bit.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-1.1.5-32bit.apk",
       "permanent": false
     },
     {
       "source": "/d/core64",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.4/DashCore-1.1.4-64bit.apk",
-      "permanent": false
-    },
-    {
-      "source": "/d/core-completa",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.4/DashCore-1.1.4-32bit-Completa-RD.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-1.1.5-64bit.apk",
       "permanent": false
     },
     {
@@ -38,12 +33,17 @@
     },
     {
       "source": "/d/link",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.1-build112/DashCore-Link-0.2.1.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-Link-0.2.1.apk",
       "permanent": false
     },
     {
       "source": "/d/link64",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.1-build112/DashCore-Link-0.2.1.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-Link-0.2.1.apk",
+      "permanent": false
+    },
+    {
+      "source": "/d/diagnostico",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-Diagnostico.apk",
       "permanent": false
     }
   ],
@@ -54,6 +54,24 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/release.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/d/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
         }
       ]
     }
