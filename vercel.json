@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/d/core",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-1.1.5-32bit-Compat.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.0-native/DashCore-1.0.0-arm32.apk",
       "permanent": false
     },
     {
       "source": "/d/core64",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-1.1.5-64bit.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.0-native/DashCore-1.0.0-arm64.apk",
       "permanent": false
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "source": "/d/link",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-Link-0.2.1.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.0-native/DashLink-0.3.0.apk",
       "permanent": false
     },
     {
       "source": "/d/link64",
-      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.1.5/DashCore-Link-0.2.1.apk",
+      "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.0-native/DashLink-0.3.0.apk",
       "permanent": false
     },
     {
