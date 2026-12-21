@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DashCore | Descargas oficiales</title>
-<meta name="description" content="Descarga DashCore 1.0.1 para radios Android de 32 y 64 bits, y DashLink para compartir la pantalla del teléfono por Wi-Fi local.">
+<meta name="description" content="Descarga DashCore 1.0.8 para radios Android de 32 y 64 bits, y DashLink para compartir la pantalla del teléfono por Wi-Fi local.">
 <meta name="theme-color" content="#040b10">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="DashCore | Tu radio. A tu manera.">
 <meta property="og:description" content="Tablero, música, mapas sin conexión y diagnóstico OBD2 para radios Android. Descarga la versión de 32 o 64 bits.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/dashboard.webp">
+<meta property="og:image" content="assets/style-dashcore-home.png">
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -213,6 +213,15 @@ footer a:hover{color:var(--text)}
 .dl-secondary strong{font-size:.95rem}
 .dl-secondary svg{width:20px;height:20px}
 @media(max-width:620px){.hero .hero-downloads .btn-sm{width:auto}.dl-primary strong{font-size:1rem}}
+
+/* Galería: imágenes completas elegidas por el proyecto. */
+.showcase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.showcase-grid figure{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.showcase-grid img{display:block;width:100%;height:auto}
+.showcase-grid figcaption{padding:18px 20px;color:var(--muted);font-size:.9rem}
+.showcase-grid strong{display:block;margin-bottom:5px;color:var(--text);font:600 1.1rem var(--display)}
+.support-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-paypal{background:#087abb;color:white}
+@media(max-width:900px){.showcase-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -223,6 +232,7 @@ footer a:hover{color:var(--text)}
     <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="30" height="30">DashCore</a>
     <ul class="nav-links">
       <li><a href="#funciones">Funciones</a></li>
+      <li><a href="#galeria">Diseños</a></li>
       <li><a href="#descargas">Descargas</a></li>
       <li><a href="#instalar">Instalar</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
@@ -243,21 +253,34 @@ footer a:hover{color:var(--text)}
         <a class="btn btn-ghost btn-sm" href="/d/core64">Descargar para 64 bits · ARM64</a>
       </div>
       <ul class="facts" aria-label="Datos rápidos">
-        <li>v1.0.1</li>
+        <li>v1.0.8</li>
         <li>Android 6.0 o superior</li>
-        <li>4.36 MB</li>
+        <li>3,90 MB</li>
         <li>ARM32 y ARM64</li>
       </ul>
-      <p class="updated">Actualizado el 19 de diciembre de 2026</p>
+      <p class="updated">Actualizado el 20 de diciembre de 2026</p>
     </div>
     <figure style="margin:0">
       <div class="screen">
-        <img src="assets/dashboard.webp" width="1280" height="720" alt="Tablero de DashCore con un Kia K5, reproductor de música, accesos rápidos y datos del motor">
+        <img src="assets/style-dashcore-home.png" width="1600" height="746" fetchpriority="high" alt="Tablero de DashCore con un Kia K5, reproductor de música, accesos rápidos y datos del motor">
       </div>
       <figcaption class="screen-cap">Tablero de DashCore, con el vehículo y el reproductor al frente</figcaption>
     </figure>
   </div>
 </div>
+
+<!-- ============ Galería elegida ============ -->
+<section id="galeria" aria-labelledby="t-galeria">
+  <div class="wrap">
+    <div class="section-head"><h2 id="t-galeria">Cuatro formas de sentir DashCore</h2><p>Elige el diseño que va contigo. Imágenes de presentación; los datos disponibles dependen de tu vehículo y de la conexión.</p></div>
+    <div class="showcase-grid">
+      <figure><img src="assets/style-orbit-world.png" width="1599" height="745" loading="lazy" decoding="async" alt="Orbit World: Planeta e instrumentos con iluminación azul."><figcaption><strong>Orbit World</strong>Planeta e instrumentos con iluminación azul.</figcaption></figure>
+      <figure><img src="assets/style-neon-world.png" width="1600" height="746" loading="lazy" decoding="async" alt="Neon World: Contornos luminosos sobre un mapa mundial."><figcaption><strong>Neon World</strong>Contornos luminosos sobre un mapa mundial.</figcaption></figure>
+      <figure><img src="assets/style-dashcore-home.png" width="1600" height="746" loading="lazy" decoding="async" alt="DashCore: Vehículo, música y accesos en tu pantalla de inicio."><figcaption><strong>DashCore</strong>Vehículo, música y accesos en tu pantalla de inicio.</figcaption></figure>
+      <figure><img src="assets/style-cyan-cockpit.png" width="1536" height="1024" loading="lazy" decoding="async" alt="Cyan Cockpit: Paneles negros, vehículo y acentos cian."><figcaption><strong>Cyan Cockpit</strong>Paneles negros, vehículo y acentos cian.</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <!-- ============ Funciones ============ -->
 <section id="funciones" aria-labelledby="t-funciones">
@@ -270,7 +293,7 @@ footer a:hover{color:var(--text)}
     <article class="feature">
       <div class="feature-text">
         <h3>Una tienda dentro de la app</h3>
-        <p>Explora 15 estilos editables y descarga fondos, animaciones de arranque, complementos del vehículo, mapas y voces sin salir de DashCore. También verás ahí las mejoras disponibles.</p>
+        <p>Explora estilos editables, incluido Cyan Cockpit en GRATIS, y descarga fondos, animaciones de arranque, complementos del vehículo, mapas y voces sin salir de DashCore. También verás ahí las mejoras disponibles.</p>
       </div>
       <div class="shot"><img src="assets/store.webp" width="1280" height="720" loading="lazy" alt="Tienda de diseños para radios dentro de DashCore"></div>
     </article>
@@ -293,7 +316,7 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="mini">
         <h3>Mapas sin internet</h3>
-        <p>Descarga tu país, busca lugares y recibe indicaciones por voz sin conexión.</p>
+        <p>Descarga tu país completo para ver sus ciudades sin conexión. La navegación guiada es opcional y requiere datos compatibles.</p>
       </div>
       <div class="mini">
         <h3>Diagnóstico OBD2</h3>
@@ -301,11 +324,11 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="mini">
         <h3>Clima y reloj</h3>
-        <p>El clima de tu ubicación y la hora del equipo para la iluminación nocturna.</p>
+        <p>Temperatura exterior de Open-Meteo y la hora del equipo para la iluminación nocturna.</p>
       </div>
       <div class="mini">
         <h3>Animaciones de arranque</h3>
-        <p>Elige una y ajusta su duración, apariencia y sonido.</p>
+        <p>Personaliza la bienvenida, el saludo latino y los GIFs con reproducción continua.</p>
       </div>
       <div class="mini">
         <h3>DashLink</h3>
@@ -332,15 +355,15 @@ footer a:hover{color:var(--text)}
             <p>Launcher, mapas descargables y diagnóstico.</p>
           </div>
         </div>
-        <p class="detail">Versión 1.0.1 · Android 6.0 o superior. Nueva edición nativa con una APK independiente para ARM32 y para ARM64. Los mapas, vehículos y animaciones se descargan desde dentro de DashCore.</p>
+        <p class="detail">Versión 1.0.8 · Android 6.0 o superior. Nueva edición nativa con una APK independiente para ARM32 y para ARM64. Los países completos, GIFs y complementos del vehículo se descargan desde la app cuando los necesitas.</p>
       </div>
       <div class="dl-btns">
         <a class="dl-btn dl-primary" href="/d/core">
-          <div><strong>Descarga para Radios Android</strong><span>ARM32 · 4.36 MB</span></div>
+          <div><strong>Descarga para Radios Android</strong><span>ARM32 · 3,90 MB</span></div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
         </a>
         <a class="dl-btn dl-secondary" href="/d/core64">
-          <div><strong>Descargar para 64 bits</strong><span>ARM64 · 4.36 MB</span></div>
+          <div><strong>Descargar para 64 bits</strong><span>ARM64 · 3,90 MB</span></div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
         </a>
       </div>
@@ -369,7 +392,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <div class="section-head">
       <h2 id="t-instalar">Instálalo en tu radio</h2>
-      <p>Cinco pasos y estás listo. Dura unos minutos.</p>
+      <p>Instala la APK y sigue el asistente de bienvenida.</p>
     </div>
 
     <div class="install-grid">
@@ -388,7 +411,7 @@ footer a:hover{color:var(--text)}
         </li>
         <li>
           <h3>Abre DashCore</h3>
-          <p>Selecciona tu vehículo y configura la conexión que quieras usar.</p>
+          <p>Pulsa Siguiente, elige el idioma y tu vehículo, descarga sus complementos si quieres y selecciona GPS u OBD2.</p>
         </li>
         <li>
           <h3>Hazlo tu pantalla de inicio</h3>
@@ -431,7 +454,7 @@ footer a:hover{color:var(--text)}
       </details>
       <details>
         <summary>¿Los mapas funcionan sin internet?</summary>
-        <div class="answer">Sí, después de descargar e instalar el país. El GPS sigue siendo necesario para conocer tu posición, y las descargas nuevas y el clima necesitan conexión.</div>
+        <div class="answer">Sí, con un país descargado. La caché de Internet guarda unos 60 MB de zonas visualizadas; una zona nunca descargada no aparecerá sin conexión. El GPS sigue siendo necesario para ubicarte y el clima requiere Internet para actualizarse.</div>
       </details>
       <details>
         <summary>¿Cómo edito los widgets y mi vehículo?</summary>
@@ -443,7 +466,7 @@ footer a:hover{color:var(--text)}
       </details>
       <details>
         <summary>¿Cómo actualizo DashCore?</summary>
-        <div class="answer">Descarga la nueva versión desde esta página y abre la APK sobre la anterior. Los mapas y complementos de la tienda se descargan por separado.</div>
+        <div class="answer">Descarga la APK de tu arquitectura y ábrela sobre una instalación oficial compatible. Si Android indica incompatibilidad, consulta la guía antes de desinstalar. Los mapas y complementos se descargan por separado.</div>
       </details>
       <details>
         <summary>¿Dónde reporto un problema?</summary>
@@ -461,7 +484,7 @@ footer a:hover{color:var(--text)}
         <h2>¿Te gusta DashCore?</h2>
         <p>Puedes apoyar el desarrollo del proyecto invitándonos un café.</p>
       </div>
-      <a class="btn btn-coffee" href="https://ko-fi.com/dashcoreapp" rel="noopener">☕ Bríndanos un café</a>
+      <div class="support-actions"><a class="btn btn-coffee" href="https://ko-fi.com/dashcoreapp" rel="noopener">☕ Ko-fi</a><a class="btn btn-paypal" href="https://www.paypal.com/paypalme/edwinhdrd" rel="noopener">Apoyar con PayPal</a></div>
     </div>
   </div>
 </div>
@@ -475,11 +498,14 @@ footer a:hover{color:var(--text)}
         <a href="https://github.com/FRITO-SALAMI/DashCore">GitHub</a>
         <a href="https://github.com/FRITO-SALAMI/DashCore/releases/latest">Novedades</a>
         <a href="https://github.com/FRITO-SALAMI/DashCore/blob/main/INSTALLATION.md">Guía de instalación</a>
+        <a href="https://github.com/FRITO-SALAMI/DashCore/blob/main/USER_GUIDE.md">Guía de uso</a>
+        <a href="https://github.com/FRITO-SALAMI/DashCore/blob/main/THIRD_PARTY_NOTICES.md">Licencias y créditos</a>
         <a href="privacy.html">Privacidad</a>
       </nav>
     </div>
     <p class="legal">Las funciones de OBD2 y de audio dependen del adaptador, del vehículo y de las capacidades de la radio. Configura DashCore con el carro estacionado y no manipules la pantalla mientras conduces.</p>
   </div>
+  <div class="wrap"><p class="legal">Clima: <a href="https://open-meteo.com/">Open-Meteo</a>. Mapas © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>.</p></div>
 </footer>
 </body>
 </html>
