@@ -9,8 +9,8 @@
       "version": "1.0.8",
       "abi": "armeabi-v7a",
       "minimumAndroid": "6.0",
-      "bytes": 3895182,
-      "sha256": "747275da46b0df15c45ae07f86c34a622a0b061905dc4fc2c920551f77efbd36",
+      "bytes": 3896662,
+      "sha256": "9aef624c26106a9917593a7b1fd7610a06d6ba7bc036d7542dba5d7e3c733574",
       "url": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.8/DashCore-1.0.8-arm32.apk",
       "versionCode": 101008
     },
@@ -20,8 +20,8 @@
       "version": "1.0.8",
       "abi": "arm64-v8a",
       "minimumAndroid": "6.0",
-      "bytes": 3895181,
-      "sha256": "e2ee12221d63326eb0dafd5e680e27ec401dd5c83c112bc7ec26339bf368c437",
+      "bytes": 3896664,
+      "sha256": "723e7b11564d9dcc341c31bf425d4648d48bade0a03a51e496f66c05b0984bdc",
       "url": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.8/DashCore-1.0.8-arm64.apk",
       "versionCode": 101008
     },
